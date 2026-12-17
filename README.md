@@ -35,4 +35,4 @@ A full-stack web app that builds personalized nutrition and workout plans.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/matei-alexandru-ciobanu-805aa42a4/) · [ciobanu.matei03@gmail.com](mailto:ciobanu.matei03@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/matei-alexandru-ciobanu) · [ciobanu.matei03@gmail.com](mailto:ciobanu.matei03@gmail.com)
