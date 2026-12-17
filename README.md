@@ -1,54 +1,38 @@
-<h1 align="center">Hi there, I'm Matei Ciobanu! 👋</h1>
+# Matei-Alexandru Ciobanu
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00C2FF&center=true&width=435&lines=Frontend+Developer;React+%7C+Next.js+%7C+JavaScript;Passionate+about+building+beautiful+UIs" alt="Typing SVG" />
-</p>
+**Frontend Developer** at DIP Software (LeaseBlocks) · Bucharest, Romania
 
-## 🚀 About Me
-💡 I'm a **frontend developer** passionate about building **modern, scalable, and high-performance web applications**.  
-💻 I specialize in **React, Next.js, JavaScript, HTML, and CSS**, but I also have experience with **Java, C, and C++** from previous projects.  
-🎯 I love **problem-solving, writing clean code, and improving user experience** through well-crafted interfaces.  
+I build features for LeaseBlocks, an enterprise leasing platform, with Angular and TypeScript. I also build full-stack web apps with Next.js and React. I am a Master's student in E-Business at the Bucharest University of Economic Studies (ASE).
 
-## 🛠️ Tech Stack
-### 🌟 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+## Tech stack
 
-### 🔹 Backend & Other Technologies
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+- **Frontend:** TypeScript, JavaScript, Angular (signals, standalone components), React, Next.js, RxJS, HTML, SCSS, Tailwind CSS
+- **Backend & data:** REST APIs, PostgreSQL, Prisma, SQL, Java / Spring Boot (basic)
+- **Testing & tools:** Jest, Git, Nx, Docker, Vercel
+- **AI:** Claude Code, OpenAI API, Google Cloud Vision
 
-## 📌 Featured Projects
-🔹 **[NextJS Food App](#)** – *Utilized Next.JS to build a high-performance, scalable web
-application, implementing both server-side rendering (SSR) and
-static site generation (SSG). *  
-🔹 **[React Poster App](#)** – *Developed a deep understanding of the React framework and features, state management, data fetching, routing*  
+## Featured project
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ciobanumatei03&show_icons=true&theme=radical&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ciobanumatei03&theme=radical&hide_border=true" />
-</p>
+### [Fitness & Nutrition App](https://github.com/ciobanumatei03/fitness-nutrition-app) · Bachelor's thesis
 
-## 🌱 Currently Learning
-- **Advanced Next.js optimizations**
-- **Serverless & edge functions**
-- **AI-powered web apps**
-- **Deep diving into UI/UX principles**
+A full-stack web app that builds personalized nutrition and workout plans.
 
-## 📫 Let's Connect!
-💼 **LinkedIn:** [https://www.linkedin.com/in/matei-alexandru-ciobanu-805aa42a4/](#)    
-📧 **Email:** [ciobanumatei03@gmail.com](#)  
+- Next.js 15 (App Router, Server Actions), React 19, PostgreSQL with Prisma, NextAuth
+- OpenAI GPT-4o generates nutrition plans, meal swaps and progress reports
+- Google Cloud Vision reads nutrition labels from photos; barcode and QR scanning for food logging
+- Analytics dashboards with Recharts, installable PWA, Tailwind CSS and shadcn/ui
 
----
+## Other projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [nextJS-food-app](https://github.com/ciobanumatei03/nextJS-food-app) | Recipe sharing app with server-side rendering | Next.js, React, SQLite |
+| [ReactPoster](https://github.com/ciobanumatei03/ReactPoster) | Posts app with state management, data fetching and routing | React, Vite |
+| [video-player](https://github.com/ciobanumatei03/video-player) | Video player with a playlist and canvas rendering | HTML, CSS, JavaScript |
+| [covid_19-project](https://github.com/ciobanumatei03/covid_19-project) | COVID-19 data pipeline (SoftServe internship) | Azure Data Factory |
+| [ProiectPOO-gestiuneRestaurant](https://github.com/ciobanumatei03/ProiectPOO-gestiuneRestaurant) | Restaurant management system | C++, OOP |
+
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/matei-alexandru-ciobanu-805aa42a4/) · [ciobanu.matei03@gmail.com](mailto:ciobanu.matei03@gmail.com)
